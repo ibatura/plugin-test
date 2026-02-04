@@ -1,0 +1,36 @@
+{
+  "name": "excel-plugin-autotests",
+  "version": "1.0.0",
+  "description": "Cross-platform autotest suite for Excel plugins (Windows COM/VSTO, Mac desktop, Office 365 web)",
+  "scripts": {
+    "build": "tsc",
+    "test": "mocha",
+    "test:windows": "PLATFORM=windows mocha",
+    "test:mac": "PLATFORM=mac mocha",
+    "test:web": "PLATFORM=web mocha",
+    "lint": "eslint src/ tests/ --ext .ts"
+  },
+  "dependencies": {
+    "webdriverio": "^9.0.0",
+    "@wdio/appium-service": "^9.0.0",
+    "appium": "^2.5.0",
+    "appium-windows-driver": "^2.12.0",
+    "appium-mac2-driver": "^1.11.0"
+  },
+  "devDependencies": {
+    "typescript": "^5.4.0",
+    "mocha": "^10.4.0",
+    "@types/mocha": "^10.0.6",
+    "@types/node": "^20.12.0",
+    "ts-node": "^10.9.2",
+    "dotenv": "^16.4.0",
+    "chai": "^4.4.0",
+    "@types/chai": "^4.3.0",
+    "eslint": "^8.57.0",
+    "@typescript-eslint/eslint-plugin": "^7.0.0",
+    "@typescript-eslint/parser": "^7.0.0"
+  },
+  "engines": {
+    "node": ">=18.0.0"
+  }
+}
